@@ -1,56 +1,56 @@
 # Join
 
-Join ist ein Kanban-Board zur Aufgabenverwaltung. Aufgaben lassen sich anlegen, Personen zuweisen und per Drag-and-drop durch die Spalten **To do**, **In progress**, **Await feedback** und **Done** schieben.
+Join is a Kanban board for task management. Tasks can be created, assigned to contacts, and moved via drag and drop through the **To do**, **In progress**, **Await feedback**, and **Done** columns.
 
-Das Projekt ist eine Gruppenarbeit aus dem Web-Development-Bootcamp der Developer Akademie. Es ist als Lernprojekt gedacht und nicht für den produktiven Einsatz ausgelegt.
+The project was created as a group assignment during the Developer Akademie web development bootcamp. It is intended as a learning project and is not designed for production use.
 
-## Funktionen
+## Features
 
-- **Anmeldung:** Registrierung, Login und Gast-Login. Passwörter werden im Browser mit PBKDF2 gehasht, die Sitzung liegt im `localStorage`.
-- **Summary:** Dashboard mit Kennzahlen (offene und erledigte Aufgaben, Aufgaben in Bearbeitung, Await feedback, nächste Deadline) und persönlicher Begrüßung.
-- **Board:** Kanban-Board mit Suche, Task-Karten, Detailansicht, Bearbeitung und Drag-and-drop zwischen den Spalten.
-- **Add Task:** Neue Aufgabe mit Titel, Beschreibung, Fälligkeitsdatum, Priorität, Kategorie, zugewiesenen Kontakten und Subtasks.
-- **Contacts:** Kontakte anlegen, bearbeiten und löschen, alphabetisch gruppiert, mit Zuweisung zu Aufgaben.
-- **Help:** Kurzanleitung zur Bedienung.
-- **Layout:** Sidebar-Navigation, mobile Ansicht und Hinweis bei Querformat auf dem Smartphone.
+- **Authentication:** Registration, login, and guest login. Passwords are hashed in the browser with PBKDF2, while the session is stored in `localStorage`.
+- **Summary:** Dashboard with key figures for open and completed tasks, tasks in progress, tasks awaiting feedback, and the next deadline, as well as a personal greeting.
+- **Board:** Kanban board with search, task cards, a detailed view, editing, and drag and drop between columns.
+- **Add Task:** Create tasks with a title, description, due date, priority, category, assigned contacts, and subtasks.
+- **Contacts:** Create, edit, and delete contacts, group them alphabetically, and assign them to tasks.
+- **Help:** A short guide explaining how to use the application.
+- **Layout:** Sidebar navigation, a mobile view, and a landscape-orientation notice on smartphones.
 
-## Technologien
+## Technologies
 
-- HTML, CSS und Vanilla JavaScript
-- [Firebase Realtime Database](https://firebase.google.com/docs/database) für Aufgaben und Kontakte
-- [Flatpickr](https://flatpickr.js.org/) für die Datumsauswahl
-- JSDoc zur Code-Dokumentation (`jsdoc`, `clean-jsdoc-theme`)
+- HTML, CSS, and vanilla JavaScript
+- [Firebase Realtime Database](https://firebase.google.com/docs/database) for tasks and contacts
+- [Flatpickr](https://flatpickr.js.org/) for date selection
+- JSDoc for code documentation (`jsdoc`, `clean-jsdoc-theme`)
 
-## Projektstruktur
+## Project Structure
 
 ```text
-index.html          Login und Registrierung
+index.html          Login and registration
 summary/            Dashboard
-board/              Kanban-Board, Drag-and-drop, Task-Details
-addTask/            Aufgabe anlegen
-contacts/           Kontaktverwaltung
-help/               Hilfe
-scripts/            Auth, Templates, Firebase-Zugriff
-styles/             gemeinsame Styles
-assets/             Logos, Icons, Schrift
+board/              Kanban board, drag and drop, task details
+addTask/            Task creation
+contacts/           Contact management
+help/               Help
+scripts/            Authentication, templates, Firebase access
+styles/             Shared styles
+assets/             Logos, icons, and fonts
 ```
 
-## Lokal starten
+## Run Locally
 
-Es ist kein Build-Schritt nötig.
+No build step is required.
 
-1. Repository klonen:
+1. Clone the repository:
 
 ```bash
 git clone https://github.com/t4nell/Join-455.git
 cd Join-455
 ```
 
-2. `index.html` im Browser öffnen.
+2. Open `index.html` in a browser.
 
-Aufgaben und Kontakte werden über die Firebase Realtime Database geladen. Dafür braucht der Browser eine Internetverbindung. Ohne Konto geht der Einstieg über **Guest Log in**; der Gastmodus hat eingeschränkte Funktionen.
+Tasks and contacts are loaded from the Firebase Realtime Database, so an internet connection is required. You can use **Guest Log in** without an account; guest mode provides limited functionality.
 
-Optional lässt sich die JSDoc-Dokumentation erzeugen:
+Optionally, generate the JSDoc documentation:
 
 ```bash
 npm install
@@ -64,4 +64,4 @@ npx jsdoc -c jsdoc.json
 - Filzteppich
 - Vitali Banmann ([VitaliBanmann](https://github.com/VitaliBanmann))
 
-Dieses Repository ist ein Fork von [VitaliBanmann/Join-Projektmanagment](https://github.com/VitaliBanmann/Join-Projektmanagment).
+This repository is a fork of [VitaliBanmann/Join-Projektmanagment](https://github.com/VitaliBanmann/Join-Projektmanagment).
